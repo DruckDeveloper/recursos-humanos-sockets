@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: co.edu.poligran.rrhh.protocolo.RespuestaTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in co.edu.poligran.rrhh.protocolo.RespuestaTest
